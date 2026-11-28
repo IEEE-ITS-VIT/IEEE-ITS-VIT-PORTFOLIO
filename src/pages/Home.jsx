@@ -119,10 +119,10 @@ export default function Home() {
                 </div>
             </Section>
         ),
-    'home.banners': () => show.banners !== false && list('banners').length > 0 && (
+        'home.banners': () => show.banners !== false && list('banners').length > 0 && (
             <Section id="home.banners" className="section tight"><div className="wrap"><Spotlight banners={list('banners')} /></div></Section>
         ),
-    'home.about': () => show.about !== false && (
+        'home.about': () => show.about !== false && (
             <Section id="home.about" className="section">
                 <div className="wrap split">
                     <div>
@@ -136,7 +136,7 @@ export default function Home() {
                 </div>
             </Section>
         ),
-    'home.domains': () => show.domains !== false && domains.length > 0 && (
+        'home.domains': () => show.domains !== false && domains.length > 0 && (
             <Section id="home.domains" className="section">
                 <div className="wrap">
                     <SectionHead overline={home.domainsOverline} title={home.domainsTitle} text={home.domainsSubtitle} />
@@ -152,7 +152,7 @@ export default function Home() {
                 </div>
             </Section>
         ),
-    'home.events': () => show.events !== false && recent.length > 0 && (
+        'home.events': () => show.events !== false && recent.length > 0 && (
             <Section id="home.events" className="section">
                 <div className="wrap">
                     <SectionHead overline={home.eventsOverline} title={home.eventsTitle} link="/timeline" linkLabel={home.eventsCta} />
@@ -160,7 +160,7 @@ export default function Home() {
                 </div>
             </Section>
         ),
-    'home.gallery': () => show.gallery !== false && gallery.length > 0 && (
+        'home.gallery': () => show.gallery !== false && gallery.length > 0 && (
             <Section id="home.gallery" className="section">
                 <div className="wrap">
                     <SectionHead overline={home.galleryOverline} title={home.galleryTitle} text={home.gallerySubtitle} link="/moments" linkLabel={home.galleryCta} />
@@ -176,7 +176,7 @@ export default function Home() {
                 </div>
             </Section>
         ),
-    'home.board': () => show.board !== false && board.length > 0 && (
+        'home.board': () => show.board !== false && board.length > 0 && (
             <Section id="home.board" className="section">
                 <div className="wrap">
                     <SectionHead overline={home.boardOverline} title={home.boardTitle} text={home.boardSubtitle} link="/web-team" linkLabel={home.boardCta} />
@@ -184,7 +184,7 @@ export default function Home() {
                 </div>
             </Section>
         ),
-    'home.cta': () => show.chill !== false && (
+        'home.cta': () => show.chill !== false && (
             <Section id="home.cta" className="section tight">
                 <div className="wrap">
                     <Reveal className="band">
