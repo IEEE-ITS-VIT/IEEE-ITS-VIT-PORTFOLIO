@@ -12,7 +12,7 @@ export default function TermsConditions() {
 
     const lastUpdated   = cfg.lastUpdated     || 'November 29, 2026'
     const contactEmail  = cfg.contactEmail    || 'ieeeits@vit.ac.in'
-    const faculty1      = cfg.faculty1        || 'Prof. John Singh K, Dept. of CSE, VIT Vellore'
+    const faculty1      = cfg.faculty1        || 'Dr. John Singh K, Dept. of CSE, VIT Vellore'
     const faculty2      = cfg.faculty2        || 'Dr. Raghavan R, SCORE, VIT Vellore'
     const campusAddress = cfg.campusAddress   || 'SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India'
     const bodyHtml      = cfg.bodyHtml

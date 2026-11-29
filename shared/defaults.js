@@ -185,7 +185,7 @@ export const DEFAULT_SETTINGS = {
     privacy: {
         lastUpdated: 'November 29, 2026',
         contactEmail: 'ieeeits@vit.ac.in',
-        faculty1: 'Prof. John Singh K, Dept. of CSE, VIT Vellore',
+        faculty1: 'Dr. John Singh K, Dept. of CSE, VIT Vellore',
         faculty2: 'Dr. Raghavan R, SCORE, VIT Vellore',
         campusAddress: 'SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India',
         bodyHtml: '',
@@ -193,7 +193,7 @@ export const DEFAULT_SETTINGS = {
     terms: {
         lastUpdated: 'November 29, 2026',
         contactEmail: 'ieeeits@vit.ac.in',
-        faculty1: 'Prof. John Singh K, Dept. of CSE, VIT Vellore',
+        faculty1: 'Dr. John Singh K, Dept. of CSE, VIT Vellore',
         faculty2: 'Dr. Raghavan R, SCORE, VIT Vellore',
         campusAddress: 'SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India',
         bodyHtml: '',
