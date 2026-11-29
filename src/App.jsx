@@ -33,6 +33,8 @@ import WebTeam from './pages/WebTeam'
 import Suggestions from './pages/Suggestions'
 import Vlogs from './pages/Vlogs'
 import Contact from './pages/Contact'
+import PrivacyPolicy from './pages/PrivacyPolicy'
+import TermsConditions from './pages/TermsConditions'
 
 // The admin dashboard is code-split so it never weighs down the public site.
 const AdminApp = lazy(() => import('./admin/AdminApp'))
@@ -128,6 +130,10 @@ function App() {
                 <Route path="/suggestions" element={<Suggestions />} />
                 <Route path="/contact" element={<Contact />} />
                 <Route path="/vlogs" element={<Vlogs />} />
+                <Route path="/privacy" element={<PrivacyPolicy />} />
+                <Route path="/privacy-policy" element={<Navigate to="/privacy" replace />} />
+                <Route path="/terms" element={<TermsConditions />} />
+                <Route path="/terms-and-conditions" element={<Navigate to="/terms" replace />} />
                 <Route path="/recruitment" element={<Lazy><Recruitment /></Lazy>} />
                 <Route path="/recruitment/test/:domainId" element={<Lazy><RecruitmentTest /></Lazy>} />
                 <Route path="/e/:slug" element={<Lazy><EventPortal /></Lazy>} />

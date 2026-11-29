@@ -102,6 +102,8 @@ export const DEFAULT_SETTINGS = {
         suggestions: { overline: 'We Value Your Voice', title: 'Suggestions & Feedback ', subtitle: 'Have an idea for a workshop? Or a way to improve our website? Let us know!' },
         contact: { overline: 'Get in Touch', title: 'Contact & Queries ', subtitle: 'Questions about events, membership or collaborations? Drop us a message and the team will get back to you.' },
         join: { overline: 'Be Part of Us', title: 'Join IEEE ITS - VIT', subtitle: "Become a part of VIT's premier information theory community." },
+        privacy: { overline: 'Legal & Privacy', title: 'Privacy Policy', subtitle: 'How IEEE ITS - VIT Chapter collects, protects, and respects your data across our website, portals, and media.' },
+        terms: { overline: 'Legal & Compliance', title: 'Terms & Conditions', subtitle: 'Guidelines and terms governing your use of IEEE ITS - VIT Chapter services, portals, and media.' },
     },
     seo: {
         titleTemplate: '%s | IEEE ITS VIT Vellore',
@@ -130,6 +132,8 @@ export const DEFAULT_SETTINGS = {
             '/contact': { title: 'Contact', description: 'Contact IEEE ITS VIT, the IEEE student chapter at VIT Vellore, about events, membership and collaborations.' },
             '/join': { title: 'Join Us', description: 'Join IEEE ITS VIT, a rising IEEE student chapter and technical club at VIT Vellore. Open to all VIT students.' },
             '/login': { title: 'Sign In', description: 'Sign in to your IEEE ITS VIT member account.', noindex: true },
+            '/privacy': { title: 'Privacy Policy', description: 'Privacy policy for IEEE Information Theory Society student chapter at VIT Vellore.' },
+            '/terms': { title: 'Terms & Conditions', description: 'Terms and conditions for IEEE Information Theory Society student chapter at VIT Vellore.' },
         },
     },
     appearance: {
@@ -403,6 +407,8 @@ export const DEFAULT_CONTENT = {
         { group: 'Community', label: 'Web Team', url: '/web-team' }, { group: 'Community', label: 'Suggestions', url: '/suggestions' },
         { group: 'Community', label: 'Contact', url: '/contact' },
         { group: 'Community', label: "ic-ETITE'28", url: `${IC}/` },
+        { group: 'Legal', label: 'Privacy Policy', url: '/privacy' },
+        { group: 'Legal', label: 'Terms & Conditions', url: '/terms' },
     ],
     social_links: [
         { platform: 'instagram', url: 'https://www.instagram.com/ieeeitsvit?igsh=MXdpbjhseXh4ZGN0' },

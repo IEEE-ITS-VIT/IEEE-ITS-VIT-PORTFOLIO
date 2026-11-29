@@ -45,6 +45,10 @@ export default function Footer() {
                 <div className="footer-word" aria-hidden="true">{site.shortName}</div>
                 <div className="footer-bottom">
                     <span>© {new Date().getFullYear()} {site.name}</span>
+                    <span style={{ display: 'inline-flex', gap: 16 }}>
+                        <Link to="/privacy">Privacy Policy</Link>
+                        <Link to="/terms">Terms & Conditions</Link>
+                    </span>
                     <span>{site.madeWith} <Link to="/web-team">Web Team</Link></span>
                 </div>
             </div>
