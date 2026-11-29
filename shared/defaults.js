@@ -12,7 +12,7 @@
 
 const IC = 'https://ic-etite-28final.vercel.app'
 
-export const PUBLIC_SETTING_KEYS = ['site', 'home', 'pages', 'seo', 'appearance', 'merch', 'blogs', 'vlogs', 'webteam', 'games', 'layout', 'image_styles', 'recruitment']
+export const PUBLIC_SETTING_KEYS = ['site', 'home', 'pages', 'seo', 'appearance', 'merch', 'blogs', 'vlogs', 'webteam', 'games', 'layout', 'image_styles', 'recruitment', 'privacy', 'terms']
 
 export const DEFAULT_SETTINGS = {
     site: {

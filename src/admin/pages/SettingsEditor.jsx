@@ -20,7 +20,15 @@ export default function SettingsEditor({ settingKey }) {
 
     useEffect(() => {
         setValue(null)
-        api.get('/admin/settings').then(r => { setValue(r.settings[settingKey]); setInitial(JSON.stringify(r.settings[settingKey])) }).catch(e => toast(e.message, 'error'))
+        api.get('/admin/settings').then(r => {
+            const val = r.settings?.[settingKey] ?? {}
+            setValue(val)
+            setInitial(JSON.stringify(val))
+        }).catch(e => {
+            toast(e.message, 'error')
+            setValue({})
+            setInitial('{}')
+        })
     }, [settingKey, toast])
 
     const dirty = value && JSON.stringify(value) !== initial
