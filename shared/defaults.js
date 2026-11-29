@@ -182,6 +182,22 @@ export const DEFAULT_SETTINGS = {
     image_styles: {},
     // Hidden until an admin opens it (Admin → Recruitment).
     recruitment: { open: false, title: 'Recruitments', intro: 'Pick the domains you want to work in. Some domains have a short online test; shortlisted candidates are invited for an interview.', resultsPublished: false },
+    privacy: {
+        lastUpdated: 'November 29, 2026',
+        contactEmail: 'ieeeits@vit.ac.in',
+        faculty1: 'Prof. John Singh K, Dept. of CSE, VIT Vellore',
+        faculty2: 'Dr. Raghavan R, SCORE, VIT Vellore',
+        campusAddress: 'SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India',
+        bodyHtml: '',
+    },
+    terms: {
+        lastUpdated: 'November 29, 2026',
+        contactEmail: 'ieeeits@vit.ac.in',
+        faculty1: 'Prof. John Singh K, Dept. of CSE, VIT Vellore',
+        faculty2: 'Dr. Raghavan R, SCORE, VIT Vellore',
+        campusAddress: 'SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India',
+        bodyHtml: '',
+    },
 }
 
 /* Admin-only settings (never sent by the public bootstrap API) */

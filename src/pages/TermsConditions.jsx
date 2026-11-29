@@ -1,11 +1,21 @@
 import { Link } from 'react-router-dom'
+import { useSite } from '../context/SiteContext'
+import { sanitizeHtml } from '../lib/safe'
 import PageHeader from '../components/PageHeader'
 import Seo from '../components/Seo'
 import Section from '../components/Section'
 import { Reveal } from '../components/Reveal'
 
 export default function TermsConditions() {
-    const lastUpdated = 'November 29, 2026'
+    const { settings } = useSite()
+    const cfg = settings.terms || {}
+
+    const lastUpdated   = cfg.lastUpdated     || 'November 29, 2026'
+    const contactEmail  = cfg.contactEmail    || 'ieeeits@vit.ac.in'
+    const faculty1      = cfg.faculty1        || 'Prof. John Singh K, Dept. of CSE, VIT Vellore'
+    const faculty2      = cfg.faculty2        || 'Dr. Raghavan R, SCORE, VIT Vellore'
+    const campusAddress = cfg.campusAddress   || 'SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India'
+    const bodyHtml      = cfg.bodyHtml
 
     return (
         <>
@@ -24,16 +34,19 @@ export default function TermsConditions() {
             <Section id="terms.main" className="section" style={{ borderTop: 0 }}>
                 <div className="wrap" style={{ maxWidth: 840 }}>
                     <Reveal>
-                        <div className="prose" style={{ maxWidth: '100%' }}>
-                            <p className="lead" style={{ marginTop: 0 }}>
-                                Welcome to the official digital platform of the <strong>IEEE Information Theory Society – Student Branch Chapter, VIT Vellore</strong> (&quot;IEEE ITS VIT&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;the Chapter&quot;). By accessing or using our website (<Link to="/">ieee-its-vit.vercel.app</Link>), our Knowledge Hub (Blogs), video channels (Vlogs), event portals, recruitment applications, and interactive tools, you agree to comply with and be bound by these Terms and Conditions (&quot;Terms&quot;).
-                            </p>
-
-                            <div className="notice" style={{ margin: '2em 0', borderLeft: '3px solid var(--accent)', background: 'var(--surface-2)', padding: '16px 20px', borderRadius: 'var(--radius-sm)' }}>
-                                <p style={{ margin: 0, fontSize: '0.95rem', color: 'var(--text)' }}>
-                                    <strong>Last Updated:</strong> {lastUpdated} · Please read these terms carefully. If you do not agree with any part of these terms, please discontinue use of our platforms.
+                        {bodyHtml ? (
+                            <div className="prose" style={{ maxWidth: '100%' }} dangerouslySetInnerHTML={{ __html: sanitizeHtml(bodyHtml) }} />
+                        ) : (
+                            <div className="prose" style={{ maxWidth: '100%' }}>
+                                <p className="lead" style={{ marginTop: 0 }}>
+                                    Welcome to the official digital platform of the <strong>IEEE Information Theory Society – Student Branch Chapter, VIT Vellore</strong> (&quot;IEEE ITS VIT&quot;, &quot;we&quot;, &quot;us&quot;, or &quot;the Chapter&quot;). By accessing or using our website (<Link to="/">ieee-its-vit.vercel.app</Link>), our Knowledge Hub (Blogs), video channels (Vlogs), event portals, recruitment applications, and interactive tools, you agree to comply with and be bound by these Terms and Conditions (&quot;Terms&quot;).
                                 </p>
-                            </div>
+
+                                <div className="notice" style={{ margin: '2em 0', borderLeft: '3px solid var(--accent)', background: 'var(--surface-2)', padding: '16px 20px', borderRadius: 'var(--radius-sm)' }}>
+                                    <p style={{ margin: 0, fontSize: '0.95rem', color: 'var(--text)' }}>
+                                        <strong>Last Updated:</strong> {lastUpdated} · Please read these terms carefully. If you do not agree with any part of these terms, please discontinue use of our platforms.
+                                    </p>
+                                </div>
 
                             <h2>1. Nature of the Chapter</h2>
                             <p>
@@ -122,12 +135,14 @@ export default function TermsConditions() {
                             </p>
                             <p>For questions, clarifications, or compliance notices regarding these Terms, please reach out to:</p>
                             <ul>
-                                <li><strong>Email:</strong> <a href="mailto:ieeeits@vit.ac.in">ieeeits@vit.ac.in</a></li>
-                                <li><strong>Faculty Coordinator:</strong> Dr. Raghavan R, SCORE, VIT Vellore</li>
-                                <li><strong>Campus Address:</strong> IEEE ITS Student Chapter, SCORE, Vellore Institute of Technology, Katpadi, Vellore, Tamil Nadu – 632014, India</li>
+                                <li><strong>Email:</strong> <a href={`mailto:${contactEmail}`}>{contactEmail}</a></li>
+                                <li><strong>Faculty Coordinator:</strong> {faculty1}</li>
+                                <li><strong>Faculty Coordinator:</strong> {faculty2}</li>
+                                <li><strong>Campus Address:</strong> {campusAddress}</li>
                                 <li><strong>Direct Inquiries:</strong> <Link to="/contact">Contact Page</Link> · <Link to="/suggestions">Feedback Form</Link></li>
                             </ul>
                         </div>
+                        )}
                     </Reveal>
                 </div>
             </Section>

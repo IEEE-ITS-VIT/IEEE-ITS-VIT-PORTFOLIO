@@ -75,6 +75,8 @@ const NAV = [
             { to: '/admin/s/appearance', label: 'Animations', icon: 'sparkles' }, { to: '/admin/s/blogs', label: 'Blogs Page', icon: 'news' },
             { to: '/admin/s/vlogs', label: 'Vlogs Page', icon: 'tv' }, { to: '/admin/s/webteam', label: 'Web Team Page', icon: 'code' },
             { to: '/admin/s/games', label: 'Games Page', icon: 'gamepad' },
+            { to: '/admin/s/privacy', label: 'Privacy Policy', icon: 'lock' },
+            { to: '/admin/s/terms', label: 'Terms & Conditions', icon: 'scroll' },
             { to: '/admin/email', label: 'Email & SMTP', icon: 'send', admin: true }, { to: '/admin/users', label: 'Users with Roles', icon: 'lock', admin: true },
             { to: '/admin/audit', label: 'Audit Log', icon: 'scroll', admin: true },
         ],

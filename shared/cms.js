@@ -450,6 +450,26 @@ export const SETTINGS_FORMS = {
             { name: 'reminderBody', label: 'Reminder — message', type: 'textarea', help: 'Placeholders: {{name}} {{domain}} {{deadline}} {{exam}} (exam links with their deadlines).' },
         ],
     },
+    privacy: {
+        label: 'Privacy Policy', fields: [
+            { name: 'lastUpdated', label: 'Last updated date (e.g. November 29, 2026)', type: 'text' },
+            { name: 'contactEmail', label: 'Contact email', type: 'text' },
+            { name: 'faculty1', label: 'Faculty Coordinator 1', type: 'text' },
+            { name: 'faculty2', label: 'Faculty Coordinator 2', type: 'text' },
+            { name: 'campusAddress', label: 'Chapter Office / Campus address', type: 'text' },
+            { name: 'bodyHtml', label: 'Full Privacy Policy (HTML / Rich Text)', type: 'html', help: 'Optional. Leave blank to use the standard chapter template with the parameters above, or write custom policy sections here.' },
+        ],
+    },
+    terms: {
+        label: 'Terms & Conditions', fields: [
+            { name: 'lastUpdated', label: 'Last updated date (e.g. November 29, 2026)', type: 'text' },
+            { name: 'contactEmail', label: 'Contact email', type: 'text' },
+            { name: 'faculty1', label: 'Faculty Coordinator 1', type: 'text' },
+            { name: 'faculty2', label: 'Faculty Coordinator 2', type: 'text' },
+            { name: 'campusAddress', label: 'Chapter Office / Campus address', type: 'text' },
+            { name: 'bodyHtml', label: 'Full Terms & Conditions (HTML / Rich Text)', type: 'html', help: 'Optional. Leave blank to use the standard chapter template with the parameters above, or write custom terms sections here.' },
+        ],
+    },
 }
 
 export const PRIVATE_SETTINGS = ['notifications', 'smtp', 'smtp_auth', 'recruitment_mail']
