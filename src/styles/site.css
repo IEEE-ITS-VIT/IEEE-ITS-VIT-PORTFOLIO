@@ -62,7 +62,7 @@ button { font: inherit; color: inherit; }
 .accent { color: var(--accent); }
 .muted { color: var(--muted); }
 .lead { font-size: clamp(1rem, 1.6vw, 1.18rem); color: var(--muted); max-width: 640px; }
-.mask { display: inline-block; overflow: hidden; vertical-align: bottom; padding-bottom: .06em; }
+.mask { display: inline-block; overflow: hidden; vertical-align: bottom; padding: .08em .08em .12em; margin: -.08em -.08em -.06em; }
 .mask > span { display: inline-block; will-change: transform; }
 
 .sec-head { display: flex; justify-content: space-between; align-items: flex-end; gap: 24px; flex-wrap: wrap; margin-bottom: clamp(32px, 5vw, 56px); }
@@ -618,7 +618,7 @@ button { font: inherit; color: inherit; }
 .footer ul a:hover { color: var(--accent); }
 .footer-brand p { color: var(--muted); max-width: 360px; margin: 16px 0 20px; }
 .footer-socials { display: flex; gap: 8px; }
-.footer-word { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: -.05em; line-height: .8; font-size: clamp(3.4rem, 15vw, 13rem); margin: clamp(40px, 7vw, 80px) 0 28px; color: var(--surface-2); white-space: nowrap; overflow: hidden; user-select: none; }
+.footer-word { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: -.05em; line-height: .96; font-size: clamp(3.4rem, 15vw, 13rem); margin: clamp(40px, 7vw, 80px) 0 28px; padding-block: .06em; color: var(--surface-2); white-space: nowrap; overflow: hidden; user-select: none; }
 .footer-bottom { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; border-top: 1px solid var(--line); padding-top: 22px; font-family: var(--font-mono); font-size: .72rem; letter-spacing: .08em; text-transform: uppercase; color: var(--muted); }
 .footer-bottom a:hover { color: var(--text); }
 @media (max-width: 900px) { .footer-top { grid-template-columns: 1fr 1fr; } .footer-brand { grid-column: 1 / -1; } }
@@ -626,8 +626,9 @@ button { font: inherit; color: inherit; }
 /* ---------- preloader ---------- */
 .loader { position: fixed; inset: 0; z-index: 1000; background: var(--bg); display: flex; flex-direction: column; justify-content: space-between; padding: var(--gutter); }
 .loader-top, .loader-bottom { display: flex; justify-content: space-between; align-items: flex-end; gap: 16px; font-family: var(--font-mono); font-size: .74rem; letter-spacing: .12em; text-transform: uppercase; color: var(--muted); }
-.loader-word { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: -.05em; line-height: .85; font-size: clamp(3.4rem, 14vw, 12rem); }
-.loader-word .ch { display: inline-block; }
+.loader-word { font-family: var(--font-display); font-weight: 700; text-transform: uppercase; letter-spacing: -.05em; line-height: 1; font-size: clamp(3.4rem, 14vw, 12rem); }
+.loader-word .mask:not(:last-child) { margin-right: -.13em; }
+.loader-word .ch { display: inline-block; letter-spacing: 0; }
 .loader-count { font-family: var(--font-display); font-size: clamp(3rem, 10vw, 8rem); font-weight: 700; line-height: .85; letter-spacing: -.04em; font-variant-numeric: tabular-nums; color: var(--accent); }
 .loader-bar { position: absolute; left: 0; bottom: 0; height: 3px; background: var(--accent); transform-origin: left; width: 100%; }
 .loader-log div { line-height: 1.8; }

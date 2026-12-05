@@ -65,7 +65,7 @@ export default function Preloader() {
                     <div>
                         <div className="loader-word">
                             {word.split('').map((ch, i) => (
-                                <span key={i} className="mask"><motion.span className="ch" initial={{ y: '110%' }} animate={{ y: 0 }} transition={{ delay: 0.1 + i * 0.05, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>{ch === ' ' ? ' ' : ch}</motion.span></span>
+                                <span key={i} className="mask"><motion.span className="ch" initial={{ y: '130%' }} animate={{ y: 0 }} transition={{ delay: 0.1 + i * 0.05, duration: 0.8, ease: [0.22, 1, 0.36, 1] }}>{ch === ' ' ? ' ' : ch}</motion.span></span>
                             ))}
                         </div>
                     </div>

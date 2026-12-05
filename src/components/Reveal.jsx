@@ -11,7 +11,7 @@ export function RevealText({ text = '', as: Tag = 'span', className, delay = 0, 
             <motion.span style={{ display: 'inline' }} {...trigger} transition={{ staggerChildren: 0.05, delayChildren: delay }} aria-hidden="true">
                 {parts.map((w, i) => (
                     <span key={i} className="mask" style={by === 'line' ? { display: 'block' } : undefined}>
-                        <motion.span variants={{ h: { y: '105%' }, s: { y: '0%' } }} transition={{ duration: 0.8, ease: EASE }}>
+                        <motion.span variants={{ h: { y: '130%' }, s: { y: '0%' } }} transition={{ duration: 0.8, ease: EASE }}>
                             {w}{by === 'word' && i < parts.length - 1 ? ' ' : ''}
                         </motion.span>
                     </span>
